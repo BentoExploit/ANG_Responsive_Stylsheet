@@ -5,67 +5,216 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colors</title>
+  <title>Colors! — Responsive Specimen Gallery</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <header>
-    <h1 id="top">Colors!</h1>
+  <div class="spectrum-bar" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <p class="eyebrow">Responsive Stylesheet</p>
+      <h1>Colors!</h1>
+      <p class="subtitle">
+        A nine-swatch specimen gallery adapting cleanly from one column on mobile,
+        to two columns on tablet, to three columns on large screens.
+      </p>
+
+      <div class="viewport-strip" aria-label="Active responsive breakpoint">
+        <span class="bp-pill bp-mobile">
+          <span class="bp-dot" aria-hidden="true"></span>
+          Mobile &lt; 772px &middot; 1 col
+        </span>
+        <span class="bp-pill bp-tablet">
+          <span class="bp-dot" aria-hidden="true"></span>
+          Tablet &ge; 772px &middot; 2 cols (45vw / 30vh)
+        </span>
+        <span class="bp-pill bp-large">
+          <span class="bp-dot" aria-hidden="true"></span>
+          Large &ge; 998px &middot; 3 cols (30vw)
+        </span>
+      </div>
+      <span class="bp-live" id="viewport-readout" aria-live="polite"></span>
+    </div>
   </header>
 
   <main>
-    <h2>Basic Media Queries</h2>
-    <p>In this assignment you will add two media queries to the css file.</p>
-    <ul>
-      <li>The first media query should trigger at 772px and change the layout of the divs to be 45% of the viewport width. The images should have a maximum height of 30% of the viewport height.</li>
+    <section class="intro-card" aria-labelledby="mq-heading">
+      <div class="intro-copy">
+        <h2 id="mq-heading">Basic Media Queries</h2>
+        <p>Click any swatch card to copy its sampled hex code, or resize the browser window to watch the layout respond automatically.</p>
+      </div>
+      <ul class="spec-list">
+        <li>
+          <span class="spec-badge">772px</span>
+          <span>Cards become <strong>45vw</strong> wide (2 per row) and images cap at <strong>30vh</strong> tall.</span>
+        </li>
+        <li>
+          <span class="spec-badge">998px</span>
+          <span>Cards shift to <strong>30vw</strong> wide (3 per row) with no extra image overrides.</span>
+        </li>
+      </ul>
+    </section>
 
-      <li>The second media query should trigger at 998px and change the layout of the divs to be 30% of the viewport width.</li>
-    </ul>
-    <p>You will need to make additional changes to ensure that the divs appear next to each other and that the images are contained within the divs.  Some of these properties include display, width and max-height.</p>
+    <section class="gallery" aria-label="Color swatches">
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#FD060E" data-name="Red" aria-label="Copy Red hex code #FD060E">
+        <div class="swatch-frame">
+          <img src="images/Red.jpeg" alt="Red" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">01</span>
+          <p class="label">Red</p>
+          <span class="swatch-hex">#FD060E</span>
+        </div>
+      </div>
 
-    <div>
-      <img src="images/Red.jpeg" alt="Red" width="200">
-      <p class = "label">Red</p>
-    </div>
-    <div>
-      <img src="images/Orange.png" alt="Orange" width="200">
-      <p class = "label">Orange</p>
-    </div>
-    <div>
-      <img src="images/Yellow.png" alt="Yellow" width="200">
-      <p class = "label">Yellow</p>
-    </div>
-    <div>
-      <img src="images/Green.png" alt="Green" width="200">
-      <p class = "label">Green</p>
-    </div>
-    <div>
-      <img src="images/Blue.png" alt="Blue" width="200">
-      <p class = "label">Blue</p>
-    </div>
-    <div>
-      <img src="images/Indigo.jpeg" alt="Indigo" width="200">
-      <p class = "label">Indigo</p>
-    </div>
-    <div>
-      <img src="images/Purple.png" alt="Purple" width="200">
-      <p class = "label">Purple</p>
-    </div>
-    <div>
-      <img src="images/Pink.jpeg" alt="Pink" width="200">
-      <p class = "label">Pink</p>
-    </div>
-    <div>
-      <img src="images/White.png" alt="White" width="200">
-      <p class = "label">White</p>
-    </div>
-    </div>
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#FF7F26" data-name="Orange" aria-label="Copy Orange hex code #FF7F26">
+        <div class="swatch-frame">
+          <img src="images/Orange.png" alt="Orange" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">02</span>
+          <p class="label">Orange</p>
+          <span class="swatch-hex">#FF7F26</span>
+        </div>
+      </div>
+
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#FFFF00" data-name="Yellow" aria-label="Copy Yellow hex code #FFFF00">
+        <div class="swatch-frame">
+          <img src="images/Yellow.png" alt="Yellow" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">03</span>
+          <p class="label">Yellow</p>
+          <span class="swatch-hex">#FFFF00</span>
+        </div>
+      </div>
+
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#00B600" data-name="Green" aria-label="Copy Green hex code #00B600">
+        <div class="swatch-frame">
+          <img src="images/Green.png" alt="Green" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">04</span>
+          <p class="label">Green</p>
+          <span class="swatch-hex">#00B600</span>
+        </div>
+      </div>
+
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#5599FF" data-name="Blue" aria-label="Copy Blue hex code #5599FF">
+        <div class="swatch-frame">
+          <img src="images/Blue.png" alt="Blue" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">05</span>
+          <p class="label">Blue</p>
+          <span class="swatch-hex">#5599FF</span>
+        </div>
+      </div>
+
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#3E10B8" data-name="Indigo" aria-label="Copy Indigo hex code #3E10B8">
+        <div class="swatch-frame">
+          <img src="images/Indigo.jpeg" alt="Indigo" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">06</span>
+          <p class="label">Indigo</p>
+          <span class="swatch-hex">#3E10B8</span>
+        </div>
+      </div>
+
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#69006D" data-name="Purple" aria-label="Copy Purple hex code #69006D">
+        <div class="swatch-frame">
+          <img src="images/Purple.png" alt="Purple" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">07</span>
+          <p class="label">Purple</p>
+          <span class="swatch-hex">#69006D</span>
+        </div>
+      </div>
+
+      <div class="swatch-card" role="button" tabindex="0" data-hex="#DA17BB" data-name="Pink" aria-label="Copy Pink hex code #DA17BB">
+        <div class="swatch-frame">
+          <img src="images/Pink.jpeg" alt="Pink" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">08</span>
+          <p class="label">Pink</p>
+          <span class="swatch-hex">#DA17BB</span>
+        </div>
+      </div>
+
+      <div class="swatch-card swatch-light" role="button" tabindex="0" data-hex="#FFFFFF" data-name="White" aria-label="Copy White hex code #FFFFFF">
+        <div class="swatch-frame">
+          <img src="images/White.png" alt="White" width="200">
+        </div>
+        <div class="swatch-meta">
+          <span class="swatch-index">09</span>
+          <p class="label">White</p>
+          <span class="swatch-hex">#FFFFFF</span>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <a href="#top">Jump to the Top</a>
+  <footer class="site-footer">
+    <p class="footer-note">ANG Responsive Stylesheet &middot; Specimen Gallery</p>
+    <a class="top-link" href="#top">Jump to the Top &uarr;</a>
   </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const readout = document.getElementById('viewport-readout');
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    function updateViewport() {
+      readout.textContent = `${window.innerWidth} × ${window.innerHeight}px`;
+    }
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 1800);
+    }
+
+    async function copySwatch(card) {
+      const hex = card.dataset.hex;
+      const name = card.dataset.name;
+      try {
+        await navigator.clipboard.writeText(hex);
+      } catch {
+        const helper = document.createElement('textarea');
+        helper.value = hex;
+        helper.style.position = 'fixed';
+        helper.style.opacity = '0';
+        document.body.appendChild(helper);
+        helper.select();
+        document.execCommand('copy');
+        helper.remove();
+      }
+      card.classList.add('is-copied');
+      setTimeout(() => card.classList.remove('is-copied'), 700);
+      showToast(`Copied ${name} (${hex})`);
+    }
+
+    document.querySelectorAll('.swatch-card').forEach((card) => {
+      card.addEventListener('click', () => copySwatch(card));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          copySwatch(card);
+        }
+      });
+    });
+
+    updateViewport();
+    window.addEventListener('resize', updateViewport);
+  </script>
 </body>
 
 </html>
